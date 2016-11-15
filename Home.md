@@ -1,4 +1,4 @@
 Welcome to the BoardGame wiki!
 
-Game Concept
+Game Concept:
 to be done....
